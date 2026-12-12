@@ -1,0 +1,22 @@
+# DeenDaily – Mosque placement refinement
+
+This update follows the two screenshots supplied by the user.
+
+## Requested appearance
+- Removed the large mosque scene from the Home screen header.
+- Kept a small, subtle mosque illustration only in the lower-right corner of the Prayer Times card.
+- The Prayer Times card keeps its existing emerald background, geometric pattern, text, countdown and navigation row.
+- The small mosque uses a translucent emerald/mint silhouette with restrained gold details.
+- No large sky panel, cloud field, moon panel or star field is displayed.
+
+## Implementation
+- Removed `mosqueHeaderScene` from `activity_main.xml`.
+- Retained `mosquePrayerScene` behind the Prayer Times card content.
+- Updated `MosqueAnimationView.java` to draw only the compact mosque illustration.
+- No new Gradle dependencies were added.
+- All original project files and features were retained.
+
+## Validation
+- All project XML files were parsed successfully.
+- ZIP integrity was checked.
+- A full Android Gradle build could not be verified in this environment because the Gradle distribution download requires network access, which was unavailable.

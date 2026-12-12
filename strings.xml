@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">ہوم</string>
+    <string name="nav_prayers">نمازیں</string>
+    <string name="nav_features">سہولیات</string>
+    <string name="features_title">سہولیات</string>
+    <string name="section_deen">دین</string>
+    <string name="section_utility">مفید ٹولز</string>
+    <string name="prayers_today">آج</string>
+    <string name="prayers_mark_all">سب کو ادا شدہ نشان زد کریں</string>
+    <string name="prayers_tracked">%1$d/%2$d درج</string>
+    <string name="prayers_settings_row">نماز کی ترتیبات</string>
+    <string name="prayers_tracker_row">نماز ٹریکر اور تسلسل</string>
+    <string name="prayers_notif_hint">پہلے ترتیبات میں نماز کی اطلاعات آن کریں</string>
+    <string name="hadith_label">حدیث</string>
+    <string name="verse_label">آیت</string>
+    <string name="qibla_facing">آپ قبلے کی طرف رخ کیے ہوئے ہیں</string>
+    <string name="qibla_turn">قبلے کی طرف ہونے تک گھومیں</string>
+    <string name="qibla_no_location">پہلے اپنا مقام سیٹ کریں: ترتیبات میں شہر منتخب کریں یا ہوم اسکرین پر “اپ ڈیٹ” دبائیں۔</string>
+    <string name="qibla_bearing">قبلہ شمال سے %1$d° کی سمت میں ہے</string>
+    <string name="qibla_no_sensor">اس فون میں قطب نما سینسر نہیں ہے۔</string>
+    <!-- Home -->
+    <string name="next_prayer">اگلی نماز</string>
+    <string name="update_location">اپ ڈیٹ</string>
+    <string name="verse_of_the_day">آج کی آیت</string>
+    <string name="location_unknown">مقام سیٹ نہیں ہے</string>
+    <string name="finding_location">آپ کا مقام تلاش کیا جا رہا ہے…</string>
+    <string name="permission_denied">مقام کی اجازت نہیں ملی۔ اجازت دیں یا ترتیبات میں شہر منتخب کریں۔</string>
+    <string name="location_failed">آپ کا مقام حاصل نہیں ہو سکا۔ لوکیشن آن کریں یا ترتیبات میں شہر منتخب کریں۔</string>
+    <string name="times_unavailable">اس مقام کے لیے نماز کے اوقات کا حساب نہیں لگایا جا سکا۔</string>
+    <string name="prayer_fajr">فجر</string>
+    <string name="prayer_sunrise">طلوعِ آفتاب</string>
+    <string name="prayer_dhuhr">ظہر</string>
+    <string name="prayer_asr">عصر</string>
+    <string name="prayer_maghrib">مغرب</string>
+    <string name="prayer_isha">عشاء</string>
+    <string name="countdown_format">%1$s میں</string>
+    <string name="cd_settings">ترتیبات</string>
+    <string name="cd_share">آیت شیئر کریں</string>
+    <string name="cd_back">واپس</string>
+    <string name="share_chooser">آیت شیئر کریں</string>
+    <string name="share_footer">DeenDaily کے ذریعے شیئر کیا گیا</string>
+
+    <!-- Settings -->
+    <string name="settings">ترتیبات</string>
+    <string name="calc_method">حساب کا طریقہ</string>
+    <string name="method_mwl">مسلم ورلڈ لیگ</string>
+    <string name="method_karachi">کراچی (جامعہ علومِ اسلامیہ)</string>
+    <string name="method_isna">ISNA (شمالی امریکہ)</string>
+    <string name="method_egypt">مصری جنرل اتھارٹی</string>
+    <string name="method_umm_al_qura">ام القریٰ (مکہ)</string>
+    <string name="adjust_title">وقت کی درستی (منٹ)</string>
+    <string name="adjust_hint">اپنی مقامی مسجد کے اوقات سے ملائیں۔ نماز کا وقت بدلنے کے لیے + / - استعمال کریں۔</string>
+    <string name="asr_title">عصر کا حساب</string>
+    <string name="asr_standard">معیاری (شافعی، مالکی، حنبلی)</string>
+    <string name="asr_hanafi">حنفی</string>
+    <string name="location_title">مقام</string>
+    <string name="choose_city">شہر منتخب کریں</string>
+    <string name="choose_city_title">ایک شہر منتخب کریں</string>
+    <string name="gps_hint">GPS لوکیشن استعمال کرنے کے لیے ہوم اسکرین پر “اپ ڈیٹ” دبائیں۔</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">اطلاعات</string>
+    <string name="azan_notifications">اذان کی اطلاعات</string>
+    <string name="notify_for">ان کے لیے اطلاع دیں:</string>
+    <string name="send_test">ٹیسٹ اطلاع بھیجیں</string>
+    <string name="test_title">ٹیسٹ اطلاع</string>
+    <string name="test_text">اطلاعات درست کام کر رہی ہیں۔</string>
+    <string name="notif_permission_needed">پہلے اذان کی اطلاعات آن کریں، پھر اطلاعات کی اجازت دیں۔</string>
+    <string name="azan_title">%1$s کا وقت</string>
+    <string name="channel_name">نماز کے اوقات</string>
+    <string name="channel_desc">ہر نماز کے وقت ایک اطلاع</string>
+
+    <!-- Home tiles, favorites -->
+    <string name="tile_qibla">قبلہ</string>
+    <string name="tile_tasbeeh">تسبیح</string>
+    <string name="tile_saved">محفوظ شدہ</string>
+    <string name="cd_favorite">پسندیدہ میں محفوظ کریں</string>
+    <string name="cd_remove">پسندیدہ سے ہٹائیں</string>
+    <string name="favorites_title">محفوظ شدہ</string>
+    <string name="favorites_empty">ابھی کچھ محفوظ نہیں کیا گیا۔ محفوظ کرنے کے لیے کسی آیت پر دل کا نشان دبائیں۔</string>
+
+    <!-- Qibla -->
+    <string name="qibla_title">قبلہ</string>
+    <string name="qibla_hint">فون کو سیدھا پکڑیں۔ کعبہ کا نشان اوپر کے تیر سے ملنے تک گھومیں۔</string>
+
+    <!-- Tasbeeh -->
+    <string name="tasbeeh_title">تسبیح</string>
+    <string name="tasbeeh_tap">دبائیں</string>
+    <string name="tasbeeh_change_hint">ذکر بدلنے کے لیے دبائیں</string>
+    <string name="tasbeeh_set_target">ہدف مقرر کریں</string>
+    <string name="tasbeeh_reset">ری سیٹ</string>
+
+    <!-- Appearance -->
+    <string name="appearance_title">ظاہری شکل</string>
+    <string name="theme_system">سسٹم ڈیفالٹ</string>
+    <string name="theme_light">لائٹ</string>
+    <string name="theme_dark">ڈارک</string>
+
+    <!-- Home additions -->
+    <string name="hadith_of_the_day">آج کی حدیث</string>
+    <string name="toast_saved">پسندیدہ میں محفوظ ہو گیا</string>
+    <string name="toast_removed">پسندیدہ سے ہٹا دیا گیا</string>
+
+    <!-- Tasbeeh -->
+    <string name="tasbeeh_choose_dhikr">ذکر منتخب کریں</string>
+    <string name="tasbeeh_no_target">کوئی ہدف نہیں</string>
+    <string name="tasbeeh_free">بلا حد گنتی</string>
+    <string name="tasbeeh_progress">%1$d / %2$d · مکمل دور: %3$d</string>
+    <string name="tasbeeh_reset_confirm">اس کاؤنٹر کو 0 پر ری سیٹ کریں؟</string>
+
+    <!-- New home tiles -->
+    <string name="tile_tracker">ٹریکر</string>
+    <string name="tile_adhkar">اذکار</string>
+    <string name="tile_calendar">ہجری</string>
+    <string name="tile_islamic">اسلامی پیک</string>
+
+    <!-- Widget -->
+    <string name="widget_desc">اگلی نماز کا وقت، ہجری تاریخ اور آج کی نمازوں کی پیش رفت</string>
+    <string name="widget_set_location">مقام سیٹ کرنے کے لیے ایپ کھولیں</string>
+    <string name="widget_prayed">ادا کی %1$d/%2$d</string>
+
+    <!-- Prayer tracker -->
+    <string name="tracker_title">نماز ٹریکر</string>
+    <string name="tracker_today">آج</string>
+    <string name="tracker_today_count">آج %2$d میں سے %1$d نمازیں مکمل ہوئیں</string>
+    <string name="tracker_streak">تسلسل</string>
+    <string name="tracker_day_streak">دن کا تسلسل</string>
+    <string name="tracker_days_streak">دن کا تسلسل</string>
+    <string name="tracker_month">اس مہینے: %2$d میں سے %1$d نمازیں</string>
+    <string name="tracker_week">پچھلے 7 دن</string>
+    <string name="tracker_selected">منتخب دن</string>
+    <string name="tracker_back_today">آج پر واپس جائیں</string>
+    <string name="tracker_hint">دیکھنے یا تبدیل کرنے کے لیے کسی دن پر ٹیپ کریں۔</string>
+    <string name="tracker_day_count">%2$d میں سے %1$d نمازیں مکمل</string>
+
+    <!-- Tasbeeh additions -->
+    <string name="tasbeeh_vibrate_on">وائبریشن: آن</string>
+    <string name="tasbeeh_vibrate_off">وائبریشن: آف</string>
+    <string name="tasbeeh_seq_on">نماز کے بعد کا طریقہ (33 · 33 · 34)</string>
+    <string name="tasbeeh_seq_off">نماز کے بعد کے طریقے سے باہر نکلیں</string>
+    <string name="tasbeeh_seq_progress">%1$d / %2$d · مرحلہ %3$d / %4$d</string>
+    <string name="tasbeeh_seq_complete">تسبیح مکمل ہوئی۔ اللہ قبول فرمائے۔</string>
+    <string name="tasbeeh_today">آج: %1$d بار</string>
+    <string name="tasbeeh_history">تاریخچہ</string>
+    <string name="tasbeeh_history_total">پچھلے 7 دن: %1$d</string>
+
+    <!-- Adhkar -->
+    <string name="adhkar_title">اذکار اور دعائیں</string>
+    <string name="adhkar_done">مکمل ✓ (دوبارہ شروع کرنے کے لیے دبائیں)</string>
+    <string name="adhkar_tap_once">مکمل ہونے پر دبائیں</string>
+    <string name="adhkar_remaining">%2$d میں سے %1$d باقی</string>
+
+    <!-- Hijri calendar -->
+    <string name="hijri_title">ہجری کیلنڈر</string>
+    <string name="hijri_today_label">آج (ہجری)</string>
+    <string name="hijri_adjust">چاند نظر آنے کے مطابق درست کریں</string>
+    <string name="hijri_adjust_hint">تاریخ حساب سے نکالی جاتی ہے، اس لیے آپ کے مقامی اعلان سے ایک دن کا فرق ہو سکتا ہے۔ ملانے کے لیے -1 / +1 استعمال کریں۔</string>
+    <string name="hijri_upcoming">آنے والے</string>
+    <string name="hijri_none">دکھانے کے لیے کچھ نہیں۔</string>
+    <string name="hijri_note">تاریخیں حساب سے نکالی گئی ہیں؛ مقامی رویتِ ہلال سے ایک یا دو دن کا فرق ہو سکتا ہے۔</string>
+    <string name="hijri_today">آج</string>
+    <string name="hijri_tomorrow">کل</string>
+    <string name="hijri_in_days">%1$d دن میں</string>
+
+    <!-- Settings: language + reminders -->
+    <string name="lang_title">مواد کی زبان</string>
+    <string name="lang_both">English + தமிழ்</string>
+    <string name="lang_hint">آیات، حدیث، اذکار اور معانی پر لاگو ہوتی ہے۔</string>
+    <string name="app_lang_title">ایپ کی زبان</string>
+    <string name="app_lang_system">سسٹم ڈیفالٹ</string>
+    <string name="app_lang_hint">مینو اور بٹنوں کی زبان بدلتی ہے۔</string>
+    <string name="reminders_title">یاد دہانیاں</string>
+    <string name="adhkar_reminders">اذکار کی یاد دہانیاں</string>
+    <string name="adhkar_reminders_hint">صبح (طلوعِ آفتاب)، شام (مغرب سے 30 منٹ پہلے) اور سونے سے پہلے (عشاء کے 90 منٹ بعد)۔</string>
+    <string name="fasting_reminders">روزوں کی یاد دہانیاں</string>
+    <string name="fasting_reminders_hint">ایامِ بیض (13-15)، عاشورہ، عرفہ اور رمضان شروع ہونے سے پہلے کی شام۔</string>
+    <string name="reminders_channel_name">یاد دہانیاں</string>
+    <string name="reminders_channel_desc">اذکار اور روزوں کی یاد دہانیاں</string>
+    <string name="fasting_reminder_title">روزے کی یاد دہانی</string>
+    <string name="now_chip">ابھی</string>
+    <string name="view_all_prayers">نماز کے تمام اوقات دیکھیں</string>
+    <string name="next_at_format">%1$s %2$s بجے · %3$s میں</string>
+    <string name="tile_quran">قرآن</string>
+    <string name="quran_title">قرآن</string>
+    <string name="quran_continue">پڑھنا جاری رکھیں</string>
+    <string name="quran_arabic_only">صرف عربی</string>
+    <string name="quran_arabic_short">عربی</string>
+    <string name="quran_language">ترجمے کی زبان</string>
+    <string name="quran_loading">لوڈ ہو رہا ہے…</string>
+    <string name="quran_missing">قرآن کا ڈیٹا لوڈ نہیں ہو سکا۔ براہِ کرم ایپ دوبارہ انسٹال کریں۔</string>
+    <string name="quran_load_failed">قرآن کا ڈیٹا لوڈ نہیں ہو سکا۔ براہِ کرم ایپ دوبارہ انسٹال کریں۔</string>
+    <string name="quran_translation_missing">اس زبان کی ترجمے والی فائل نہیں ملی یا پڑھی نہیں جا سکی۔</string>
+    <string name="quran_verses_fmt">%1$d آیات</string>
+    <string name="quran_reader_caption">%1$d آیات · شیئر کرنے کے لیے کسی آیت کو دیر تک دبائیں</string>
+    <string name="tile_listen">سنیں</string>
+    <string name="listen_title">سنیں</string>
+    <string name="audio_reciter">قاری</string>
+    <string name="audio_loading">لوڈ ہو رہا ہے…</string>
+    <string name="audio_playing">چل رہا ہے</string>
+    <string name="audio_paused">رکا ہوا</string>
+    <string name="audio_no_internet">انٹرنیٹ کنکشن نہیں ہے۔ آڈیو آن لائن اسٹریم ہوتا ہے۔</string>
+    <string name="audio_error">یہ تلاوت نہیں چل سکی۔ کنکشن چیک کر کے دوبارہ کوشش کریں۔</string>
+    <string name="audio_channel_name">قرآن آڈیو</string>
+    <string name="audio_channel_desc">قرآن کی تلاوت چلانے کے کنٹرول</string>
+    <string name="cd_play">چلائیں</string>
+    <string name="cd_pause">روکیں</string>
+    <string name="cd_next">اگلی سورت</string>
+    <string name="cd_previous">پچھلی سورت</string>
+    <string name="cd_stop">بند کریں</string>
+    <string name="audio_tab_surahs">سورتیں</string>
+    <string name="audio_tab_duas">دعائیں</string>
+
+    <!-- About & credits -->
+    <string name="about_title">تعارف اور شکریہ</string>
+    <string name="about_button">تعارف اور شکریہ</string>
+    <string name="about_version">ورژن %1$s</string>
+    <string name="about_intro">DeenDaily نماز کے اوقات اور قرآن کے لیے ایک مفت معاون ایپ ہے۔ نماز کے اوقات، قبلہ اور ہجری تاریخ آپ کے فون ہی پر نکالی جاتی ہیں۔</string>
+    <string name="credits_quran_title">قرآن کا متن اور تراجم</string>
+    <string name="credits_quran_body">عربی متن اور تراجم Tanzil Project (tanzil.net) کی طرف سے فراہم کیے گئے ہیں۔\n\nEnglish: Muhammad Taqi-ud-Din al-Hilali and Muhammad Muhsin Khan\nTamil: Jan Trust Foundation\nHindi: Muhammad Farooq Khan and Muhammad Ahmed\nBengali: Zohurul Hoque\nUrdu: Fateh Muhammad Jalandhry\nMalayalam: Cheriyamundam Abdul Hameed and Kunhi Mohammed Parappoor</string>
+    <string name="credits_audio_title">تلاوت کی آڈیو</string>
+    <string name="credits_audio_body">تلاوتیں mp3quran.net اور everyayah.com سے اسٹریم ہوتی ہیں، اس لیے انٹرنیٹ کنکشن ضروری ہے۔ تمام حقوق قاریوں اور ان کے ناشرین کے ہیں۔</string>
+    <string name="credits_calc_title">نماز کے اوقات، قبلہ اور ہجری تاریخ</string>
+    <string name="credits_calc_body">نماز کے اوقات معیاری فلکیاتی طریقوں سے نکالے جاتے ہیں اور آپ کی مقامی مسجد کے نقشے سے چند منٹ مختلف ہو سکتے ہیں۔ ملانے کے لیے ترتیبات میں وقت کی درستی استعمال کریں۔\n\nہجری تاریخ حساب سے نکالی جاتی ہے، اس لیے مقامی رویتِ ہلال سے ایک دن کا فرق ہو سکتا ہے۔ اسے ہجری کیلنڈر اسکرین پر درست کریں۔\n\nقبلے کے لیے فون کو سیدھا پکڑیں اور دھات اور مقناطیس سے دور رکھیں۔</string>
+    <string name="credits_privacy_title">آپ کا ڈیٹا</string>
+    <string name="credits_privacy_body">آپ کا مقام صرف اسی فون میں محفوظ رہتا ہے اور صرف نماز کے اوقات اور قبلہ نکالنے کے کام آتا ہے۔ آپ کے شہر کا نام تلاش کرنے کے لیے فون کی لوکیشن سروس استعمال ہوتی ہے، جو Google سے رابطہ کر سکتی ہے۔ قرآن آڈیو اوپر بتائی گئی سائٹس سے اسٹریم ہوتا ہے۔ DeenDaily میں کوئی اکاؤنٹ نہیں اور کوئی اشتہار نہیں ہیں۔</string>
+    <string name="credits_note">دعائیں، اذکار اور تراجم آپ کی مدد کے لیے ہیں۔ دینی فیصلوں کے لیے کسی مستند عالم سے رجوع کریں۔</string>
+
+    <!-- Battery optimization -->
+    <string name="battery_hint">بعض فونز (Xiaomi, Oppo, Vivo, Samsung) میں بیٹری سیونگ نماز کی اطلاعات روک سکتی ہے۔ اذان ہمیشہ آنے کے لیے DeenDaily کو \"Not optimized\" / \"Unrestricted\" پر سیٹ کریں۔</string>
+    <string name="allow_battery">بیٹری کی ترتیبات کھولیں</string>
+    <string name="settings_unavailable">ترتیبات کی اسکرین نہیں کھل سکی۔</string>
+
+    <!-- Adhan sound -->
+    <string name="adhan_sound_title">اذان کی آواز</string>
+    <string name="adhan_sound_1">اذان</string>
+    <string name="adhan_sound_2">اذان 2</string>
+    <string name="adhan_sound_3">اذان 3</string>
+    <string name="adhan_sound_default">فون کی اطلاع کی آواز</string>
+    <string name="adhan_sound_silent">بغیر آواز (صرف اطلاع)</string>
+    <string name="adhan_preview">نمونہ سنیں</string>
+    <string name="adhan_stop">بند کریں</string>
+    <string name="adhan_sound_hint">اطلاع آنے پر اذان بجتی ہے، اس لیے فون کی آواز آن رکھیں۔</string>
+
+    <!-- Ramadan -->
+    <string name="ramadan_title">رمضان · دن %1$d</string>
+    <string name="ramadan_suhoor_ends">سحری کا اختتام (امساک)</string>
+    <string name="ramadan_iftar">افطار</string>
+    <string name="ramadan_suhoor_in">سحری ختم ہونے میں %1$s</string>
+    <string name="ramadan_iftar_in">افطار میں %1$s</string>
+    <string name="ramadan_tomorrow_suhoor">اگلی سحری ختم ہونے میں %1$s</string>
+
+    <!-- Home: today strip, warnings, Quran card -->
+    <string name="today_strip_title">آج کی نمازیں</string>
+    <string name="home_quran_continue">قرآن پڑھنا جاری رکھیں</string>
+    <string name="cd_dismiss">بند کریں</string>
+    <string name="warn_notif">اطلاعات بند ہیں، اس لیے اذان نہیں بجے گی۔ اجازت دینے کے لیے دبائیں۔</string>
+    <string name="warn_battery">اس فون میں بیٹری سیونگ اذان روک سکتی ہے۔ DeenDaily کو Unrestricted کرنے کے لیے دبائیں۔</string>
+    <string name="warn_azan_off">نماز کی اطلاعات بند ہیں۔ اذان آن کرنے کے لیے دبائیں۔</string>
+
+    <!-- Prayer calculation: more methods + custom angles -->
+    <string name="method_kuwait">کویت</string>
+    <string name="method_qatar">قطر</string>
+    <string name="method_singapore">سنگاپور (MUIS)</string>
+    <string name="method_turkey">ترکیہ (دیانت)</string>
+    <string name="method_dubai">دبئی (UAE)</string>
+    <string name="method_custom">حسبِ ضرورت زاویے</string>
+    <string name="custom_fajr_angle">فجر کا زاویہ</string>
+    <string name="custom_isha_angle">عشاء کا زاویہ</string>
+    <string name="custom_angle_hint">فجر اور عشاء کے لیے افق کے نیچے سورج کا زاویہ مقرر کریں۔ اپنے مقامی ادارے کی قدریں استعمال کریں۔</string>
+
+    <string name="ramadan_soon_title">رمضان کاؤنٹ ڈاؤن</string>
+    <string name="ramadan_soon_note">کیلنڈر کے حساب سے · مقامی رویتِ ہلال کے اعلان سے تصدیق کریں</string>
+    <string name="ramadan_unit_days">دن</string>
+    <string name="ramadan_unit_hours">گھنٹے</string>
+    <string name="ramadan_unit_mins">منٹ</string>
+    <string name="ramadan_unit_secs">سیکنڈ</string>
+    <string name="ramadan_soon_first">پہلی سحری · %1$s</string>
+
+    <!-- First-launch setup -->
+    <string name="country_title">آپ کہاں ہیں؟</string>
+    <string name="country_india">بھارت</string>
+    <string name="country_srilanka">سری لنکا</string>
+    <string name="country_other">دیگر</string>
+    <string name="onboarding_asr_title">عصر کا حساب</string>
+    <string name="onboarding_asr_standard">معیاری (شافعی، مالکی، حنبلی)</string>
+    <string name="onboarding_asr_hanafi">حنفی</string>
+
+    <!-- Store (affiliate links) -->
+    <string name="tile_store">اسٹور</string>
+    <string name="store_title">اسٹور</string>
+    <string name="store_disclosure">یہاں کچھ لنکس ایفیلی ایٹ لنکس ہیں۔ ان کے ذریعے خریداری پر آپ کو کوئی اضافی خرچ نہیں ہوگا اور DeenDaily کو معمولی کمیشن مل سکتا ہے۔ قیمت اور دستیابی فروخت کنندہ طے کرتا ہے۔</string>
+    <string name="store_all">سب</string>
+    <string name="store_view">دیکھیں</string>
+    <string name="store_view_on">%1$s پر دیکھیں</string>
+    <string name="store_empty">یہاں ابھی کچھ نہیں ہے۔ جلد دیکھیں، ان شاء اللہ۔</string>
+    <string name="store_no_browser">یہ لنک کھولنے کے لیے کوئی براؤزر نہیں ملا۔</string>
+</resources>

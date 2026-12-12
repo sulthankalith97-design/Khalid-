@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App name (used in AndroidManifest, activity_main.xml, widget) -->
+    <string name="app_name">DeenDaily</string>
+
+    <!-- activity_main.xml:48 -->
+    <string name="bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيم</string>
+
+    <!-- activity_settings.xml (language radio buttons) -->
+    <string name="lang_en">English</string>
+    <string name="lang_ta">தமிழ்</string>
+    <string name="lang_hi">हिन्दी</string>
+    <string name="lang_ur">اردو</string>
+    <string name="lang_bn">বাংলা</string>
+    <string name="lang_ml">മലയാളം</string>
+
+    <!-- TasbeehActivity.java: first 3 items (0,1,2) are used for the 33-33-34 sequence -->
+    <string-array name="dhikr_arabic">
+        <item>سُبْحَانَ ٱللَّٰه</item>
+        <item>ٱلْحَمْدُ لِلَّٰه</item>
+        <item>ٱللَّٰهُ أَكْبَر</item>
+        <item>لَا إِلَٰهَ إِلَّا ٱللَّٰه</item>
+        <item>أَسْتَغْفِرُ ٱللَّٰه</item>
+    </string-array>
+
+    <string-array name="dhikr_translit">
+        <item>Subhanallah</item>
+        <item>Alhamdulillah</item>
+        <item>Allahu Akbar</item>
+        <item>La ilaha illallah</item>
+        <item>Astaghfirullah</item>
+    </string-array>
+
+    <string-array name="dhikr_meaning">
+        <item>Glory be to Allah</item>
+        <item>All praise is for Allah</item>
+        <item>Allah is the Greatest</item>
+        <item>There is no god but Allah</item>
+        <item>I seek forgiveness from Allah</item>
+    </string-array>
+
+    <string-array name="dhikr_meaning_ta">
+        <item>அல்லாஹ் தூய்மையானவன்</item>
+        <item>எல்லாப் புகழும் அல்லாஹ்வுக்கே</item>
+        <item>அல்லாஹ் மிகப் பெரியவன்</item>
+        <item>அல்லாஹ்வைத் தவிர வேறு இறைவன் இல்லை</item>
+        <item>அல்லாஹ்விடம் மன்னிப்புக் கோருகிறேன்</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/settingsRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_l"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_icon_button"
+                android:padding="11dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/cd_back"
+                android:src="@drawable/ic_back" />
+
+            <TextView
+                style="@style/Text.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/settings" />
+        </LinearLayout>
+
+        <!-- Appearance -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_m">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/appearance_title" />
+
+            <RadioGroup
+                android:id="@+id/rgTheme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:id="@+id/rbThemeSystem"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/theme_system" />
+
+                <RadioButton
+                    android:id="@+id/rbThemeLight"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/theme_light" />
+
+                <RadioButton
+                    android:id="@+id/rbThemeDark"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/theme_dark" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- App (UI) language -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_m">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/app_lang_title" />
+
+            <Button
+                android:id="@+id/btnAppLang"
+                style="@style/Widget.DeenDaily.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/app_lang_hint" />
+        </LinearLayout>
+
+        <!-- Content language -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_m">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/lang_title" />
+
+            <RadioGroup
+                android:id="@+id/rgLang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:id="@+id/rbLangEn"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lang_en" />
+
+                <RadioButton
+                    android:id="@+id/rbLangTa"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lang_ta" />
+
+                <RadioButton
+                    android:id="@+id/rbLangBoth"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lang_both" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/lang_hint" />
+        </LinearLayout>
+
+        <!-- Reminders -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_m">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/reminders_title" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swAdhkar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/adhkar_reminders"
+                android:textColor="@color/on_surface"
+                android:textSize="16sp" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_m"
+                android:text="@string/adhkar_reminders_hint" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swFasting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/fasting_reminders"
+                android:textColor="@color/on_surface"
+                android:textSize="16sp" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/fasting_reminders_hint" />
+        </LinearLayout>
+
+        <!-- Notifications -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_m">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/notifications_title" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swAzan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/azan_notifications"
+                android:textColor="@color/on_surface"
+                android:textSize="16sp" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:text="@string/notify_for" />
+
+            <CheckBox
+                android:id="@+id/cbFajr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/prayer_fajr"
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp" />
+
+            <CheckBox
+                android:id="@+id/cbDhuhr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/prayer_dhuhr"
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp" />
+
+            <CheckBox
+                android:id="@+id/cbAsr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/prayer_asr"
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp" />
+
+            <CheckBox
+                android:id="@+id/cbMaghrib"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/prayer_maghrib"
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp" />
+
+            <CheckBox
+                android:id="@+id/cbIsha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/prayer_isha"
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/txtBatteryHint"
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                android:text="@string/battery_hint"
+                android:textColor="@color/warning"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnBattery"
+                style="@style/Widget.DeenDaily.Button.Outlined"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/allow_battery"
+                android:visibility="gone" />
+
+            <!-- Adhan sound -->
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:text="@string/adhan_sound_title" />
+
+            <RadioGroup
+                android:id="@+id/rgAdhanSound"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnPreviewAdhan"
+                style="@style/Widget.DeenDaily.Button.Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/adhan_preview" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/adhan_sound_hint" />
+
+            <Button
+                android:id="@+id/btnTestNotif"
+                style="@style/Widget.DeenDaily.Button.Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/send_test" />
+        </LinearLayout>
+
+        <!-- Calculation method -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_m">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/calc_method" />
+
+            <Button
+                android:id="@+id/btnMethod"
+                style="@style/Widget.DeenDaily.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:id="@+id/llCustom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Text.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/space_s"
+                    android:text="@string/custom_angle_hint" />
+
+                <LinearLayout
+                    android:id="@+id/llCustomRows"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Asr -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_m">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/asr_title" />
+
+            <RadioGroup
+                android:id="@+id/rgAsr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:id="@+id/rbAsrStandard"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/asr_standard" />
+
+                <RadioButton
+                    android:id="@+id/rbAsrHanafi"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/asr_hanafi" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- Time adjustment -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_m">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/adjust_title" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/adjust_hint" />
+
+            <LinearLayout
+                android:id="@+id/llAdjust"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <!-- Location -->
+        <LinearLayout
+            style="@style/Widget.DeenDaily.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                style="@style/Text.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/location_title" />
+
+            <TextView
+                android:id="@+id/txtCurrentLocation"
+                style="@style/Text.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/location_unknown" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/gps_hint" />
+
+            <Button
+                android:id="@+id/btnChooseCity"
+                style="@style/Widget.DeenDaily.Button.Outlined"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:text="@string/choose_city" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAbout"
+            style="@style/Widget.DeenDaily.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:text="@string/about_button" />
+
+    </LinearLayout>
+</ScrollView>

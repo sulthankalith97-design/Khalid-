@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+  <!-- Dark: Theme.DeenDaily (values/themes.xml) is DayNight and reads values-night/colors.xml.
+       This file only keeps the legacy AppTheme alias in sync. -->
+  <style name="Base.AppTheme" parent="Theme.DeenDaily" />
+  <style name="AppTheme" parent="Base.AppTheme" />
+</resources>

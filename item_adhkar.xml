@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.DeenDaily.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_m">
+
+    <TextView
+        android:id="@+id/txtAdhkarArabic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:layoutDirection="rtl"
+        android:lineSpacingExtra="6dp"
+        android:textColor="@color/on_surface"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/txtAdhkarMeaning"
+        style="@style/Text.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_m"
+        android:lineSpacingExtra="3dp"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/txtAdhkarSource"
+        style="@style/Text.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_s" />
+
+    <Button
+        android:id="@+id/btnAdhkarCount"
+        style="@style/Widget.DeenDaily.Button.Outlined"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_s" />
+</LinearLayout>

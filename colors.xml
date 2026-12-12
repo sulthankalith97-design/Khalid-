@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DeenDaily v4 design system (DARK) -->
+    <color name="bg">#0D1713</color>
+    <color name="surface">#15231D</color>
+    <color name="soft_tile">#1E3027</color>
+    <color name="surface_warm">#1B2620</color>
+    <color name="divider">#2A3B33</color>
+    <color name="primary">#7FCBA3</color>
+    <color name="on_primary">#08261A</color>
+    <color name="primary_container">#1F4636</color>
+    <color name="hero_start">#0A3126</color>
+    <color name="hero_end">#14573F</color>
+    <color name="gold">#D6B570</color>
+    <color name="gold_light">#F0DDAF</color>
+    <color name="gold_soft">#2B2616</color>
+    <color name="on_surface">#EEF2EE</color>
+    <color name="text_secondary">#C3D0C8</color>
+    <color name="text_muted">#8FA499</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="warning">#E6B85D</color>
+    <color name="warning_container">#33290F</color>
+    <color name="error">#F0998A</color>
+    <color name="error_container">#3A1E19</color>
+    <color name="success">#7FCBA3</color>
+    <color name="hl_yellow">#4A4120</color>
+    <color name="hl_green">#1F4630</color>
+    <color name="hl_blue">#1F3A52</color>
+    <color name="hl_pink">#4D2A33</color>
+    <color name="scrim">#99000000</color>
+</resources>
